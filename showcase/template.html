@@ -34,7 +34,7 @@ section{position:relative;padding-block:clamp(76px,10vw,140px);isolation:isolate
 /* nav */
 .nav{position:fixed;inset:0 0 auto;z-index:50;background:rgba(3,5,6,.96);border-bottom:1px solid transparent;transition:border-color .3s}.nav.on{border-color:var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:20px}
-.brand{display:inline-flex;align-items:center;min-height:44px;font:700 1.15rem/1 var(--display);color:#fff;text-decoration:none;white-space:nowrap}.brand b{color:var(--gold);margin-left:.28em}
+.brand{display:inline-flex;align-items:center;gap:14px;min-height:44px;font:700 1.15rem/1 var(--display);color:#fff;text-decoration:none;white-space:nowrap}.brand b{color:var(--gold)}
 .nav ul{display:flex;gap:2px}.nav li a{display:block;padding:11px 13px;font-size:.95rem;color:var(--muted);text-decoration:none;border-radius:8px;transition:color .2s,background .2s}
 .nav li a:hover{color:#fff;background:rgba(72,116,122,.3)}.nav li a[aria-current]{color:var(--gold)}
 .prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--teal-hi),var(--mint),var(--gold),var(--lav))}
@@ -160,8 +160,8 @@ td{text-align:right;padding:9px;border-radius:6px;background:rgba(143,196,189,ca
 .ag .hand{margin-top:22px}.ag .say{margin-top:12px;color:var(--muted)}
 .tog{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.rv2{font-size:1rem;color:var(--muted);margin-left:auto;align-self:center}.rv2 b{font:700 1.5rem/1 var(--display);color:var(--gold-lt);font-variant-numeric:tabular-nums}
 footer{border-top:1px solid var(--line);background:linear-gradient(120deg,var(--deep),#13211f);color:var(--muted);padding-block:48px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center;font-size:.95rem}footer .brand{gap:14px;font-size:1.4rem}footer .brand b{margin:0}footer .cta{margin:0}
-.me{flex:none;width:88px;height:88px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--gold),0 0 18px -2px rgba(220,196,141,.55)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center;font-size:.95rem}footer .brand{font-size:1.4rem}footer .me{width:88px;height:88px}footer .cta{margin:0}
+.me{flex:none;width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--gold),0 0 18px -2px rgba(220,196,141,.55)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 footer .btn svg{fill:currentColor;stroke:none}
 @media(max-width:640px){footer .cta{width:100%}footer .btn{flex:1 1 100%;justify-content:center}}
@@ -179,7 +179,7 @@ footer .btn svg{fill:currentColor;stroke:none}
 @media print{.js .rv:not(.in){opacity:1;transform:none}}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="nav" id="nav"><div class="wrap"><a class="brand" href="#top">Alexis<b>Gamboa</b></a>
+<header class="nav" id="nav"><div class="wrap"><a class="brand" href="#top"><img class="me" src="{{photo}}" width="46" height="46" alt=""><span>Alexis <b>Gamboa</b></span></a>
 <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
 <nav aria-label="Sections"><ul id="links"><li><a href="#dataset">Dataset</a></li><li><a href="#brief">Brief</a></li><li><a href="#o1">Objective 1</a></li><li><a href="#o2">Objective 2</a></li><li><a href="#o3">Objective 3</a></li><li><a href="#o4">Objective 4</a></li><li><a href="#notes">Limits</a></li><li><a href="#answer">Answer</a></li></ul></nav></div><i class="prog" id="prog"></i></header>
 <main id="main">
