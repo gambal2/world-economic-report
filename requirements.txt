@@ -1,0 +1,11 @@
+pandas
+openpyxl
+matplotlib
+seaborn
+plotly
+dash
+ipykernel
+nbformat
+nbclient
+pillow
+pygments
